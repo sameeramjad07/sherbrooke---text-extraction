@@ -1,0 +1,81 @@
+# ── Pipeline outputs (generated) ──────────────────────────────────────────────
+cache/
+output/
+**/filings_cache/
+
+# ── Dataset (large; obtain separately) ────────────────────────────────────────
+dataset/data.csv
+dataset/*.csv
+data/*.csv
+
+# ── Ground truth annotations & inventory (large / professor-provided) ───────────
+ground_truth/TXT files from edgar/
+ground_truth/inventory_output/
+
+# ── Local experiment / scratch scripts ─────────────────────────────────────────
+testing/filings_cache/
+testing/*_output.txt
+testing/*_structured.txt
+testing/*.md
+testing/parser_output.txt
+testing/diagnose_output.txt
+testing/bs4_output.txt
+
+# ── Test run artifacts ─────────────────────────────────────────────────────────
+tests/test_output.txt
+
+# ── Python ─────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# ── ML / model caches ─────────────────────────────────────────────────────────
+.cache/
+.huggingface/
+*.pt
+*.bin
+*.safetensors
+
+# ── Secrets & local config ─────────────────────────────────────────────────────
+.env
+.env.*
+*.pem
+*.key
+.vscode/sftp.json
+
+# ── IDE / OS ───────────────────────────────────────────────────────────────────
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs & temp files ─────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+/tmp/
+
+# ── Jupyter ────────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints

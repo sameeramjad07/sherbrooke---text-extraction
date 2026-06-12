@@ -1,0 +1,26 @@
+Total unique (portfolio, year) pairs: 22186
+Unique Report_Links: 9881
+
+Format distribution in sample:
+  HTML                : 95
+  TXT                 : 5
+
+Year distribution:
+year
+2007     400
+2008     946
+2009     932
+2010     896
+2011     919
+2012     926
+2013     941
+2014    1324
+2015    1722
+2016    1784
+2017    1779
+2018    1799
+2019    1768
+2020    1738
+2021    1743
+2022    1788
+2023     781

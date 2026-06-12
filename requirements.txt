@@ -1,0 +1,12 @@
+beautifulsoup4
+lxml
+requests
+pandas
+tqdm
+docling
+rouge-score
+bert-score
+vllm
+transformers
+accelerate
+pymupdf
